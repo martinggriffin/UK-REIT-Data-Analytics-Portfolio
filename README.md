@@ -6,6 +6,23 @@ Capstone for the Imperial Professional Certificate in Data Analytics (2026), upd
 
 How did the rise in gilt yields after 2021 reprice UK listed property, and when would it make sense to hold the sector again?
 
+## Original submission (September 2026, scored 120/120)
+
+Client: a UK sovereign fund (long only, ungeared, sterling) asked whether to put 10% of a £1bn portfolio, £100m, into UK listed property after a fall of about 44% from the 2021 peak, with the ten largest companies trading at an average 30% discount to their own valuations.
+
+Four findings, across descriptive, diagnostic, predictive and prescriptive work:
+
+1. The sector became much more rate-sensitive from mid-2022. The break test picks 20 July 2022. Before it, the link between sector returns and changes in the 10-year gilt yield is indistinguishable from zero; after it, the coefficient is −0.0900 (t −11.79).
+2. The repricing is broadly what the rise in gilt yields implies. Sector value and the 10-year yield are cointegrated, with each percentage point on the yield worth about 12% off sector value. At the sample end the residual was +1.7%, not distinguishable from zero.
+3. A 10% allocation lowers the fund's historical Sharpe ratio from 0.804 to 0.633 (0.676 with the property dividends credited). Four of the ten companies are already held through the fund's FTSE 100 tracker.
+4. Under purged and embargoed validation, three classifiers match the 73.6% majority-class benchmark and do not separate the classes (Matthews correlation about zero).
+
+Wider discounts were not followed by better returns. Where discounts closed, it was through takeovers rather than re-rating.
+
+Methods: stationarity, structural break and cointegration tests with error correction; robust regression with Newey-West errors and block bootstrap intervals; three classifiers on 14 features with a time-ordered split; constrained portfolio optimisation. Tools: Python and pandas, Tableau, Excel.
+
+The December 2026 update below re-runs the tests on the full history from 1993.
+
 ## Decision (December 2026)
 
 Do not allocate. The re-entry condition is not met: the rolling coefficient of sector returns on the 10-year gilt yield was −0.093 (t −5.4) on 20 November 2026, against a 2006–2021 median of −0.006.
