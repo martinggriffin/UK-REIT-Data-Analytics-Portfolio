@@ -31,12 +31,12 @@ Do not allocate. The re-entry condition is not met: the rolling coefficient of s
 
 | Area | Result |
 |---|---|
-| Structural break | 19 July 2022 is the only break in the rate relationship since 1993 (sup-Wald 93.6 against a critical value of 8.85; 2.2 over 1993–2021). Bootstrap range on 2006+ data: 10 June to 9 August 2022. |
+| Structural break | The December update estimates 19 July 2022 (original September estimate: 20 July 2022) as the only break in the rate relationship since 1993 (sup-Wald 93.6 against a critical value of 8.85; 2.2 over 1993–2021). Bootstrap range on 2006+ data: 10 June to 9 August 2022. |
 | Before the break | January 2008 to July 2022 coefficient −0.0023 (t −0.30): about zero, even in rising-yield and hiking periods. |
 | Cointegration | Present only after 2022. In rolling windows it is significant 5% of the time before 2022 and 67% of the time since mid-2025. |
 | Valuation | On 20 November 2026 the sector was 8.1% above its rate-implied level (7.2% excluding SEGRO). |
 | Dividends | Since 1996 the ten core REITs returned 9.4% a year with dividends against 5.6% on price alone. From the 2021 peak the fall is −19% with dividends and −34% on price. |
-| Classifier | Rates features, logistic regression, 5-year window: holdout MCC 0.21 against 0.08 for persistence. Holding cash on flagged days returned 6.2% a year against −1.0% for the sector. |
+| Classifier | In an exploratory holdout comparison, the classifier achieved MCC 0.21 against 0.08 for persistence. These point estimates alone do not establish a reliable improvement. The December 2026 working notes report a 95% interval for the difference of −0.13 to +0.33; the original notebook and calculation have not yet been independently reproduced. Reported hold-or-cash returns are not presented as verified results pending reproduction of the period, annualisation, cash benchmark, costs and single-switch limitation. |
 | Common factor | The first principal component explains 75% of daily variation since 2022, against 59% over 2001–2021. |
 | What did not explain rate sensitivity | NAV discount (rank correlation −0.04, p 0.70) and annual-report metrics. Only five companies report WAULT. |
 | Re-entry rule back-test | 6.5% a year against 9.5% buy and hold over 1993–2026. It is a review trigger, not a trading rule. |
@@ -62,7 +62,9 @@ Data rules: a company is left out on days when more than 10% of its last 63 retu
 - UK housebuilders and property lenders.
 - Non-UK government bond yields (US, Germany, France, Japan and others) to replace the gilt-only rate factor outside the UK.
 
-The same data, rebuilt into module data sets, is used in Stage 1 of the Imperial Machine Learning and AI capstone: [bbo-capstone-global-reits](https://github.com/martinggriffin/bbo-capstone-global-reits).
+This earlier Data Analytics study is the baseline for the ongoing Imperial Machine Learning and AI capstone, which uses rebuilt module data sets: [bbo-capstone-global-reits](https://github.com/martinggriffin/bbo-capstone-global-reits).
+
+Research authorship and AI use for the current machine learning capstone: [How this work was produced](https://github.com/martingriffin/bbo-capstone-global-reits/blob/main/README.md#10-how-this-work-was-produced).
 
 ## Author
 
